@@ -14,3 +14,6 @@ This page will only go through the code and map changes, while leaving the rules
 ##Map changes:
 - The Brig has gotten a major overhaul, still serves the same purpose.
 - The Magistrate's office is now a classy waiting room.
+
+##Standard equipment and machinery changes:
+- Security Officers are now issued shotguns with riot ammunition by default.
