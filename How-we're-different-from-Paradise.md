@@ -1,5 +1,3 @@
-#How we're different from Paradise
-
 This page will only go through the code and map changes, while leaving the rules, both OOC and IC ones out of it, since they're not really a matter of code.
 
 ##General gameplay changes:
