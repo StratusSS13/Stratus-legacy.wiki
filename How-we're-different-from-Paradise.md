@@ -1,0 +1,16 @@
+#How we're different from Paradise
+
+This page will only go through the code and map changes, while leaving the rules, both OOC and IC ones out of it, since they're not really a matter of code.
+
+##General gameplay changes:
+- There is now a pain system. Getting more than 30 damage will make your screen blurry and your character will stutter. Any damage above 50 will be a rather large problem, eventually turning lethal if untreated.
+
+##Role/Job changes:
+- There is no longer the job of Magistrate.
+- The Mechanic is now the Explorer, with EVA storage and gateway access. And there's two of them!
+- Civilians are now called Visitors, don't confuse the two!
+- All Head of Staff roles can no longer be picked to become antagonists.
+
+##Map changes:
+- The Brig has gotten a major overhaul, still serves the same purpose.
+- The Magistrate's office is now a classy waiting room.
