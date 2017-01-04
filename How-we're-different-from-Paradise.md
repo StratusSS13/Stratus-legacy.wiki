@@ -2,6 +2,7 @@ This page will only go through the code and map changes, while leaving the rules
 
 ##General gameplay changes:
 - There is now a pain system. Getting more than 30 damage will make your screen blurry and your character will stutter. Any damage above 50 will be a rather large problem, eventually turning lethal if untreated.
+- Point at someone with a gun in your hand - you'll aim at them.
 
 ##Role/Job changes:
 - There is no longer the job of Magistrate.
