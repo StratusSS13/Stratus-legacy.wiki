@@ -17,3 +17,4 @@ This page will only go through the code and map changes, while leaving the rules
 ##Standard equipment and machinery changes:
 - Security Officers are now issued shotguns with riot ammunition by default.
 - THE RIG SUITS WORK ONCE MORE. THIS IS DOPE!!!!111!!!1!~~~
+- Stunprods can no longer fit in your backpack, but they can go on your back.
