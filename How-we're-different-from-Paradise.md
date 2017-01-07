@@ -8,7 +8,7 @@ This page will only go through the code and map changes, while leaving the rules
 - There is no longer the job of Magistrate.
 - The Mechanic is now the Explorer, with EVA storage and gateway access. And there's two of them!
 - Civilians are now called Visitors, don't confuse the two!
-- All Head of Staff roles can no longer be picked to become antagonists.
+- All Head of Staff roles can no longer be round-start antagonists.
 
 ##Map changes:
 - The Brig has gotten a major overhaul, still serves the same purpose.
